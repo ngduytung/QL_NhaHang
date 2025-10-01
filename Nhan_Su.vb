@@ -11,11 +11,11 @@
     Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
         List_DS.View = View.Details
-        List_DS.Columns.Add("Mã nhân viên", 80, HorizontalAlignment.Center)
-        List_DS.Columns.Add("Họ nhân viên", 120, HorizontalAlignment.Center)
-        List_DS.Columns.Add("Tên nhân viên", 100, HorizontalAlignment.Center)
-        List_DS.Columns.Add("Ngày sinh", 100, HorizontalAlignment.Center)
-        List_DS.Columns.Add("Chức vụ", 100, HorizontalAlignment.Center)
+        List_DS.Columns.Add("Mã NS", 80, HorizontalAlignment.Center)
+        List_DS.Columns.Add("Tên NS", 120, HorizontalAlignment.Center)
+        List_DS.Columns.Add("Ngày", 100, HorizontalAlignment.Center)
+        List_DS.Columns.Add("Loại", 100, HorizontalAlignment.Center)
+        List_DS.Columns.Add("Chức Vụ", 100, HorizontalAlignment.Center)
         List_DS.Columns.Add("Lương", 100, HorizontalAlignment.Center)
 
     End Sub
@@ -23,8 +23,9 @@
         Dim MaNS As String = TxtMaNS.Text.Trim()
         Dim TenNhanSu As String = TxtTen.Text.Trim()
         Dim Ngay As String = Date_N.Text.Trim()
-        Dim ChucVu As String = Cb_Loai.Text.Trim()
+        Dim Loai As String = Cb_Loai.Text.Trim()
         Dim Luong As String = TxtLuong.Text.Trim()
+        Dim ChucVu As String = CB_CV.Text.Trim()
         If MaNS = "" Then
             MessageBox.Show("Mã nhân viên không được để trống!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning)
             Exit Sub
@@ -38,6 +39,7 @@
         Dim item As New ListViewItem(MaNS)
         item.SubItems.Add(TenNhanSu)
         item.SubItems.Add(Ngay)
+        item.SubItems.Add(Loai)
         item.SubItems.Add(ChucVu)
         item.SubItems.Add(Luong)
         List_DS.Items.Add(item)
@@ -76,6 +78,7 @@
                 Date_N.Text = iTEM.SubItems(3).Text
                 Cb_Loai.Text = iTEM.SubItems(4).Text
                 TxtLuong.Text = iTEM.SubItems(5).Text
+                CB_CV.Text = iTEM.SubItems(6).Text
                 Exit Sub
             End If
         Next
@@ -94,7 +97,7 @@
                 If Not String.IsNullOrWhiteSpace(Date_N.Text) Then item.SubItems(3).Text = Date_N.Text
                 If Not String.IsNullOrWhiteSpace(Cb_Loai.Text) Then item.SubItems(4).Text = Cb_Loai.Text
                 If Not String.IsNullOrWhiteSpace(TxtLuong.Text) Then item.SubItems(5).Text = TxtLuong.Text
-
+                If Not String.IsNullOrWhiteSpace(CB_CV.Text) Then item.SubItems(6).Text = CB_CV.Text
                 MsgBox("Lưu thành công")
                 TxtMaNS.Clear()
                 TxtLuong.Clear()

@@ -23,6 +23,7 @@ Public Class Tai_Chinh
         Dim MaGD As String = TxtMaGD.Text.Trim()
         Dim SoTien As String = TxtSoTien.Text.Trim()
         Dim NoiDung As String = TxtNoiDung.Text.Trim()
+        Dim LoaiGD As String = CbLoaiGD.Text.Trim()
         Dim Ngay As String = Date_N.Text.Trim()
         If MaGD = "" Then
             MessageBox.Show("Mã Giao Dịch không được để trống!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning)
@@ -35,9 +36,10 @@ Public Class Tai_Chinh
             End If
         Next
         Dim item As New ListViewItem(MaGD)
-        item.SubItems.Add(MaGD)
+        item.SubItems.Add(SoTien)
         item.SubItems.Add(NoiDung)
         item.SubItems.Add(Ngay)
+        item.SubItems.Add(LoaiGD)
         List_DS.Items.Add(item)
         MessageBox.Show("Thêm Mã Giao Dịch thành công!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information)
 

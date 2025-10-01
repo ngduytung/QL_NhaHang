@@ -12,3 +12,4 @@ c:\users\admin\documents\visual studio 2015\Projects\qly_nha_hang\qly_nha_hang\o
 c:\users\admin\documents\visual studio 2015\Projects\qly_nha_hang\qly_nha_hang\obj\Debug\qly_nha_hang.Form1.resources
 c:\users\admin\documents\visual studio 2015\Projects\qly_nha_hang\qly_nha_hang\obj\Debug\qly_nha_hang.Nhan_Su.resources
 c:\users\admin\documents\visual studio 2015\Projects\qly_nha_hang\qly_nha_hang\obj\Debug\qly_nha_hang.Tai_Chinh.resources
+C:\Users\Admin\Documents\Visual Studio 2015\Projects\qly_nha_hang\qly_nha_hang\obj\Debug\qly_nha_hang.vbprojResolveAssemblyReference.cache
